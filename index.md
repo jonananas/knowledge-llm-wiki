@@ -144,4 +144,4 @@
 
 ## Comparisons
 
-No comparison pages yet.
+- [[ai-assisted-development-practices]] - Curated table of the key sources on working with AI coding agents, and why each matters.

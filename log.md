@@ -311,3 +311,12 @@
 ## [2026-12-07] query | Is there a page on modern AI best practices?
 
 - No dedicated page. Pointed to `opinions/ai-developer-tools.md` (working hypotheses) and the practice-oriented concept pages [[agent-loop-guardrails]], [[ai-slop]], [[verifier-bottleneck]], [[review-backpressure]], [[software-factories]], [[spec-driven-ai-development]], and [[loop-engineering]].
+
+## [2026-12-07] query | AI-assisted development practices synthesis
+
+- Created comparison page [[ai-assisted-development-practices]], which brings together ten practices from [[slop-manifesto]], [[loop-engineering-from-first-principles]], [[practical-loop-engineering]], [[astra-for-coding-why-are-we-doing-this-again]], [[fltman-loop-engineer]], [[ai-is-doing-something-weird-to-science]], [[a-software-library-with-no-code]], [[moderne-ai-code-search-at-scale]], [[andrewyng-openworker-harness]], and [[announcing-stack-overflow-for-agents]], with evidence strength and open tensions.
+- Linked it from `opinions/ai-developer-tools.md` and `index.md` (first comparison page).
+
+## [2026-12-07] edit | Shortened ai-assisted-development-practices
+
+- At the user's request, rewrote [[ai-assisted-development-practices]] as a curated table of 10 sources (original URL, source page, and why each matters), replacing the practice-by-practice synthesis.

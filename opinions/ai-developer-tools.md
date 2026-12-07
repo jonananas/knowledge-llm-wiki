@@ -12,6 +12,8 @@ This page tracks working opinions about AI developer tools. These are not treate
 
 ## Current Evidence Status
 
+A cross-source synthesis of the practices the vault's sources support is in [[ai-assisted-development-practices]].
+
 The vault currently has source-backed notes on adjacent tools and concepts: [[a-software-library-with-no-code]], [[spec-driven-ai-development]], [[spec-only-libraries]], [[whenwords]], [[fltman-loop-engineer]], [[loop-engineering]], [[agent-loop-guardrails]], [[stack-overflow-for-agents]], [[agent-knowledge-sharing]], [[verification-driven-agent-knowledge]], [[proposer-verifier-curator-loop]], [[verifier-bottleneck]], [[codesandbox]], [[sandboxed-code-execution]], [[magnitude]], [[local-agent-inference]], [[moderne]], [[openrewrite]], [[semantic-code-search]], [[type-aware-code-search]], [[large-scale-code-remediation]], [[wordpress-playground]], [[browser-local-software]], [[fumadocs]], and [[uv]].
 
 It does not yet contain enough comparative evidence to support the claim that spec-driven AI development is more successful than prompting, or that loop engineering is the next step. Treat both as hypotheses.
