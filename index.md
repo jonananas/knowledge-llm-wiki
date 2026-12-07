@@ -21,6 +21,7 @@
 - [[moderne-ai-code-search-at-scale]] - Moderne's August 2024 post on scalable natural-language method-invocation search using OpenRewrite, embeddings, top-k selection, and model chaining.
 - [[nabla-c0d3-sslyze]] - GitHub repository for SSLyze, a CLI and Python library for SSL/TLS configuration scanning and CI compliance checks.
 - [[openai-codex]] - OpenAI's Codex CLI repository README and TypeScript SDK README, covering surfaces, install, ChatGPT/API-key auth, and the SDK that wraps the CLI over JSONL.
+- [[oxide-rfd-576-using-llms]] - Bryan Cantrill's Oxide RFD on LLM use: responsibility-first values, a separate bar for each use, self-review of LLM code, no LLM-authored public or personal prose, and anti-patterns (mandates, shaming, anthropomorphising).
 - [[observable-2-0]] - Observable's February 2024 announcement of Observable Framework as a code-first static site generator for data apps, dashboards, and reports.
 - [[pnpm-vs-npm-vs-yarn-vs-bun-2026]] - DEV/Pockit comparison of npm, Yarn, pnpm, and Bun as JavaScript package managers in early 2026.
 - [[practical-loop-engineering]] - Addy Osmani's practitioner account of bounded goals, recurring and scheduled loops, independent verification, and retaining human judgment.
@@ -40,6 +41,7 @@
 - [[armin-ronacher]] - Software developer and author of the Astra coding critique and software-factory experiment.
 - [[automattic]] - Company behind WordPress.com and related WordPress ecosystem products, used here as long-term stewardship context.
 - [[bun]] - JavaScript runtime with an integrated speed-focused package manager.
+- [[bryan-cantrill]] - Oxide co-founder and CTO, author of RFD 576 on LLM use.
 - [[caleb-writes-code]] - Creator of a short explainer on multi-agent workflow graphs.
 - [[claude-code]] - Coding-agent environment described by Loop Engineer and Osmani; product-primitives details need official-doc verification.
 - [[codex-cli]] - OpenAI's open-source local coding agent (CLI, IDE, desktop, cloud) with SDKs that drive the CLI programmatically.
@@ -63,6 +65,7 @@
 - [[observable-framework]] - Open-source static site generator for data apps, combining Markdown/JavaScript frontends with polyglot build-time data loaders.
 - [[openrewrite]] - Framework for large-scale automated code search and refactoring, including type-aware method patterns and recipes.
 - [[openworker]] - MIT-licensed agent project with a desktop app and an embeddable Harness SDK.
+- [[oxide-computer]] - Rack-scale on-premises cloud computer company that publishes its engineering RFDs publicly.
 - [[pnpm]] - JavaScript package manager focused on disk efficiency, strictness, and strong workspace support.
 - [[physag3d]] - Agent-assisted 3D asset generation project combining textured geometry with articulated and compliant behavior.
 - [[rikiya-takehi]] - MIT CSAIL researcher and co-first author of the weight-space programming post.
@@ -114,6 +117,7 @@
 - [[large-scale-code-remediation]] - Finding and changing code across many repositories for migrations, security fixes, dependency updates, and platform standardization.
 - [[instance-segmentation]] - Computer-vision task that returns per-object masks rather than only bounding boxes.
 - [[loop-engineering]] - Designing agent-loop triggers, sensors, incremental corrections, verification, stopping conditions, budgets, and handoff; a loop can sit within a workflow graph.
+- [[llm-usage-policies]] - Organisation or project guidance on when and how to use LLMs and who is accountable for the result.
 - [[local-agent-inference]] - Running agent workflows on local models with hardware-aware model selection, quantization/context tradeoffs, model lifecycle management, and privacy/offline constraints.
 - [[mdx-documentation]] - Documentation authoring that combines Markdown prose with JSX components and JavaScript expressions.
 - [[outdated-software-exposure]] - Risk from exposed old CMS, plugin, library, framework, or server versions with known vulnerabilities.

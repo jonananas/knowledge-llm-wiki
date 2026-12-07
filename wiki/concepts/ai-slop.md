@@ -26,7 +26,11 @@ From [[slop-manifesto]]:
 - Measure outcomes (what shipped, who uses it) rather than lines, PRs, or tokens. See [[software-factories]].
 - Limit generation to review capacity, e.g. with [[review-backpressure]].
 
+[[oxide-rfd-576-using-llms]] turns several of these into company rules: the responsible engineer must review LLM-generated code before anyone else does. Code should not be regenerated wholesale in response to review comments, because that makes "iterative review impossible". Public and personal writing should not be LLM-authored at all.
+
 ## Related Pages
+
+- [[llm-usage-policies]]
 
 - [[verifier-bottleneck]]
 - [[review-backpressure]]

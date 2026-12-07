@@ -320,3 +320,10 @@
 ## [2026-12-07] edit | Shortened ai-assisted-development-practices
 
 - At the user's request, rewrote [[ai-assisted-development-practices]] as a curated table of 10 sources (original URL, source page, and why each matters), replacing the practice-by-practice synthesis.
+
+## [2026-12-07] ingest | Oxide RFD 576: Using LLMs at Oxide
+
+- Ingested https://rfd.shared.oxide.computer/rfd/0576 (Bryan Cantrill; published; no date on the page).
+- Created raw capture `raw/oxide-rfd-576-using-llms.md`, source page [[oxide-rfd-576-using-llms]], concept page [[llm-usage-policies]], and entity pages [[oxide-computer]] and [[bryan-cantrill]].
+- Updated [[ai-slop]] and added the RFD to the [[ai-assisted-development-practices]] table.
+- Added follow-ups for RFD 3, Cantrill's "intellectual fly is open" post, the Pangram 4 report, and (on [[llm-usage-policies]]) the Ghostty AI policy; updated `index.md`.
