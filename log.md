@@ -327,3 +327,10 @@
 - Created raw capture `raw/oxide-rfd-576-using-llms.md`, source page [[oxide-rfd-576-using-llms]], concept page [[llm-usage-policies]], and entity pages [[oxide-computer]] and [[bryan-cantrill]].
 - Updated [[ai-slop]] and added the RFD to the [[ai-assisted-development-practices]] table.
 - Added follow-ups for RFD 3, Cantrill's "intellectual fly is open" post, the Pangram 4 report, and (on [[llm-usage-policies]]) the Ghostty AI policy; updated `index.md`.
+
+## [2026-12-07] ingest | Portal by Spotify cut my Claude Code token usage by 90%
+
+- Ingested https://engineering.atspotify.com/2026/9/portal-by-spotify-cut-my-claude-code-token-usage-by-90 (Dimitri Mazmanov, 2026-09-03).
+- Created raw capture `raw/portal-by-spotify-claude-code-token-usage.md`, source page [[portal-by-spotify-claude-code-token-usage]], concept page [[model-routing]], and entity page [[portal-by-spotify]].
+- Updated [[claude-code]] (hooks used to enforce routing) and [[agent-harnesses]] (intercepting tool calls to control cost).
+- Flagged on the source page: the 90% covers bulk reads only, from four scenarios in one repo, with no counting method; the article also promotes the product. Added follow-ups for the shunt source, the plugin marketplace, the AiKA Modes docs, and the Gartner forecast. Updated `index.md`.

@@ -1,7 +1,7 @@
 ---
 type: entity
 tags: [ai-agents, developer-tools, coding-agents]
-updated: 2026-10-27
+updated: 2026-12-07
 ---
 
 # Claude Code
@@ -12,6 +12,8 @@ The [[a-software-library-with-no-code]] source also mentions Claude Code as one 
 
 In [[practical-loop-engineering]], Addy Osmani describes `/goal` for bounded, measurable work, `/loop` for recurring local checks, and `/schedule` for cloud routines. He reports session and expiry behavior for local recurring loops as of August 2026. These details remain article-sourced and time-sensitive.
 
+[[portal-by-spotify-claude-code-token-usage]] uses Claude Code's plugin system (hooks, scripts and skills) to enforce [[model-routing]]. A PreToolUse hook blocks large `Read` calls and redirects Claude to a skill that delegates the read to a cheaper model. The author found that CLAUDE.md rules alone were "advisory, not enforced".
+
 ## In This Vault
 
 This page is currently based on a third-party repository and Osmani's practitioner article. It should be expanded from official Claude Code documentation before using it as a general reference on Claude Code behavior.
@@ -21,6 +23,7 @@ This page is currently based on a third-party repository and Osmani's practition
 - [[loop-engineer]]
 - [[loop-engineering]]
 - [[spec-driven-ai-development]]
+- [[model-routing]]
 
 ## Follow-ups
 

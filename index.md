@@ -24,6 +24,7 @@
 - [[oxide-rfd-576-using-llms]] - Bryan Cantrill's Oxide RFD on LLM use: responsibility-first values, a separate bar for each use, self-review of LLM code, no LLM-authored public or personal prose, and anti-patterns (mandates, shaming, anthropomorphising).
 - [[observable-2-0]] - Observable's February 2024 announcement of Observable Framework as a code-first static site generator for data apps, dashboards, and reports.
 - [[pnpm-vs-npm-vs-yarn-vs-bun-2026]] - DEV/Pockit comparison of npm, Yarn, pnpm, and Bun as JavaScript package managers in early 2026.
+- [[portal-by-spotify-claude-code-token-usage]] - Spotify Engineering post (Sep 2026) on cutting Claude Code tokens by sending large reads and boilerplate to Gemini Flash modes on Portal, enforced by hooks; the 90% figure is thin and bulk-read only.
 - [[practical-loop-engineering]] - Addy Osmani's practitioner account of bounded goals, recurring and scheduled loops, independent verification, and retaining human judgment.
 - [[rf-detr-docs]] - Roboflow RF-DETR documentation for a real-time detection transformer model family supporting detection, segmentation, and keypoint detection preview.
 - [[slop-manifesto]] - AIE Code Summit 2026 community manifesto against AI slop: effort asymmetry, human ownership, reviewing at some level, and fixing the system rather than the output.
@@ -66,6 +67,7 @@
 - [[openrewrite]] - Framework for large-scale automated code search and refactoring, including type-aware method patterns and recipes.
 - [[openworker]] - MIT-licensed agent project with a desktop app and an embeddable Harness SDK.
 - [[oxide-computer]] - Rack-scale on-premises cloud computer company that publishes its engineering RFDs publicly.
+- [[portal-by-spotify]] - Spotify's commercial developer portal whose AiKA Modes run declarative agents on an ephemeral runtime.
 - [[pnpm]] - JavaScript package manager focused on disk efficiency, strictness, and strong workspace support.
 - [[physag3d]] - Agent-assisted 3D asset generation project combining textured geometry with articulated and compliant behavior.
 - [[rikiya-takehi]] - MIT CSAIL researcher and co-first author of the weight-space programming post.
@@ -119,6 +121,7 @@
 - [[loop-engineering]] - Designing agent-loop triggers, sensors, incremental corrections, verification, stopping conditions, budgets, and handoff; a loop can sit within a workflow graph.
 - [[llm-usage-policies]] - Organisation or project guidance on when and how to use LLMs and who is accountable for the result.
 - [[local-agent-inference]] - Running agent workflows on local models with hardware-aware model selection, quantization/context tradeoffs, model lifecycle management, and privacy/offline constraints.
+- [[model-routing]] - Sending I/O-heavy agent work to cheaper models while the frontier model keeps reasoning and editing; enforced by tool-call hooks.
 - [[mdx-documentation]] - Documentation authoring that combines Markdown prose with JSX components and JavaScript expressions.
 - [[outdated-software-exposure]] - Risk from exposed old CMS, plugin, library, framework, or server versions with known vulnerabilities.
 - [[object-detection]] - Computer-vision task of identifying object instances with bounding boxes and class labels.
