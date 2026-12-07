@@ -300,3 +300,14 @@
 ## [2026-11-19] query | Does OpenWorker run as a service or a local application?
 
 - Answered from [[andrewyng-openworker-harness]] and [[openworker]]: by default it is a library embedded in your application process, a separate agent service is optional, and the OpenWorker Desktop App is a different, local product.
+
+## [2026-12-07] ingest | No AI Slop: A Manifesto
+
+- Ingested https://www.slopmanifesto.com (AIE Code Summit 2026 speakers and attendees).
+- Created raw capture `raw/slop-manifesto.md`, source page [[slop-manifesto]], and concept page [[ai-slop]].
+- Updated [[verifier-bottleneck]], [[review-backpressure]], [[software-factories]], [[kyle-mistele]] (listed contributor), and [[humanlayer]] (signature gist, WSFF essay).
+- Added follow-ups for swyx's "No More Slop" talk, Tejas Kumar's and Jake Nations's essays, the Ghostty AI policy, and "Why Software Factories Fail"; updated `index.md`.
+
+## [2026-12-07] query | Is there a page on modern AI best practices?
+
+- No dedicated page. Pointed to `opinions/ai-developer-tools.md` (working hypotheses) and the practice-oriented concept pages [[agent-loop-guardrails]], [[ai-slop]], [[verifier-bottleneck]], [[review-backpressure]], [[software-factories]], [[spec-driven-ai-development]], and [[loop-engineering]].

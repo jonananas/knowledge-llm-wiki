@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [software-engineering, ai-agents, automation, developer-tools]
-updated: 2026-10-27
+updated: 2026-12-07
 ---
 
 # Software Factories
@@ -53,7 +53,7 @@ Its main failure was confusing activity with validated progress. Roughly 75,000 
 
 ## Design Implications for AI-Inclusive Factories
 
-- Define throughput as accepted, reviewable change rather than tokens, lines of code, tasks, or commits.
+- Define throughput as accepted, reviewable change rather than tokens, lines of code, tasks, or commits. [[slop-manifesto]] makes the same point: what shipped and who uses it matters "FAR MORE" than lines, PRs, tokens, or parallel agents.
 - Apply [[review-backpressure]] to scheduled coding loops so new PRs do not accumulate beyond human review capacity. [[loop-engineering-from-first-principles]]
 - Keep requirements and acceptance criteria outside the producing agent's control.
 - Use independent verification where possible; a model grading its own work can reproduce the same blind spots.

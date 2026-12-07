@@ -1,7 +1,7 @@
 ---
 type: concept
 tags: [ai, science, verification, evaluation]
-updated: 2026-10-27
+updated: 2026-12-07
 ---
 
 # Verifier Bottleneck
@@ -34,7 +34,11 @@ Functional tests cover only part of this verifier. Production software also need
 
 The research DAG in [[graph-engineering-explained-in-8min]] devotes many nodes to verification, illustrating that verification can itself be parallelized. The diagram alone does not establish independence or correctness of those checks; correlated agent judgments would leave the bottleneck unresolved.
 
+[[slop-manifesto]] states the same asymmetry as a team norm: producing a large PR or document costs "approaching zero, while the cost of reviewing it remains constant." It calls output that ignores this [[ai-slop]] and asks senders to review before passing work on.
+
 ## Related Pages
+
+- [[ai-slop]]
 
 - [[ai-in-science]]
 - [[proposer-verifier-curator-loop]]

@@ -25,6 +25,7 @@
 - [[pnpm-vs-npm-vs-yarn-vs-bun-2026]] - DEV/Pockit comparison of npm, Yarn, pnpm, and Bun as JavaScript package managers in early 2026.
 - [[practical-loop-engineering]] - Addy Osmani's practitioner account of bounded goals, recurring and scheduled loops, independent verification, and retaining human judgment.
 - [[rf-detr-docs]] - Roboflow RF-DETR documentation for a real-time detection transformer model family supporting detection, segmentation, and keypoint detection preview.
+- [[slop-manifesto]] - AIE Code Summit 2026 community manifesto against AI slop: effort asymmetry, human ownership, reviewing at some level, and fixing the system rather than the output.
 - [[sparks-of-weight-space-programming]] - Takehi, Teoh, Zhang, and Khattab's November 2026 MIT CSAIL post showing GPT-6 Astra reading, fixing, and writing neural network weights directly.
 - [[supra-3d-physag3d]] - Repository for an agent-assisted single-image-to-interactive-3D workflow, with explicit runtime and validation limits.
 - [[urbanadventurer-whatweb]] - GitHub repository for WhatWeb, a web technology fingerprinting scanner useful for detecting exposed technology and version information.
@@ -86,6 +87,7 @@
 - [[agent-loop-guardrails]] - Controls that keep agent loops bounded, verifiable, affordable, sandboxed, reviewable, and human-gated.
 - [[agent-harnesses]] - Runtimes that wrap a model in a tool loop with sessions, approvals, guardrails, isolation, and recovery.
 - [[agent-knowledge-sharing]] - Letting agents reuse, contribute, and verify shared operational knowledge instead of rediscovering fixes in isolated sessions.
+- [[ai-slop]] - Low-effort AI output passed along unowned and unreviewed, costing the reader more to understand than it cost to produce.
 - [[ai-in-science]] - AI participation in scientific discovery workflows, especially candidate generation plus independent verification.
 - [[browser-local-software]] - Running substantial application runtimes inside the browser before optional sync, hosting, or publishing.
 - [[build-time-data-loaders]] - Preparing dashboard data during build as static snapshots to improve performance, reduce source-system exposure, and simplify static deployment.
